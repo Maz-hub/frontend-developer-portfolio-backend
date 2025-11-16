@@ -1,61 +1,23 @@
-# 🚀 Getting started with Strapi
+# Frontend Developer Portfolio – Backend
 
-Strapi comes with a full featured [Command Line Interface](https://docs.strapi.io/dev-docs/cli) (CLI) which lets you scaffold and manage your project in seconds.
+Hey there! 👋 This is the Strapi 5 backend that powers my personal frontend developer portfolio. It stores the projects, blog posts, and media that the public site consumes, and it keeps everything tidy in one place so I can focus on building new work instead of maintaining a custom CMS.
 
-### `develop`
+## Tech Stack
 
-Start your Strapi application with autoReload enabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-develop)
+- **Strapi 5** with the TypeScript-ready project structure.
+- **PostgreSQL** (Neon-hosted in production, SQLite fallback for local experimentation).
+- **Cloudinary** for asset storage via the official Strapi upload provider.
+- **Node 18+ / npm** with the default Strapi tooling and scripts.
 
-```
-npm run develop
-# or
-yarn develop
-```
+## Content Architecture
 
-### `start`
+| Collection | What it stores | Highlights |
+| --- | --- | --- |
+| `Project` | Featured & past work for the portfolio | title, description, image, live URL, repo URL, date, category enum (FEM, CS50W, Freelance, Personal), featured flag, repeatable `Tech` component |
+| `Post` | Blog posts and long-form notes | title, slug, excerpt, Rich Text body, image, publish date with draft/publish workflow |
+| `Tech` component | Individual technologies used in a project | simple `name` field, plugged into the `Project` repeatable zone |
 
-Start your Strapi application with autoReload disabled. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-start)
+Because everything lives in Strapi collections, the frontend can fetch exactly what it needs through REST or GraphQL without additional glue code.
 
-```
-npm run start
-# or
-yarn start
-```
 
-### `build`
-
-Build your admin panel. [Learn more](https://docs.strapi.io/dev-docs/cli#strapi-build)
-
-```
-npm run build
-# or
-yarn build
-```
-
-## ⚙️ Deployment
-
-Strapi gives you many possible deployment options for your project including [Strapi Cloud](https://cloud.strapi.io). Browse the [deployment section of the documentation](https://docs.strapi.io/dev-docs/deployment) to find the best solution for your use case.
-
-```
-yarn strapi deploy
-```
-
-## 📚 Learn more
-
-- [Resource center](https://strapi.io/resource-center) - Strapi resource center.
-- [Strapi documentation](https://docs.strapi.io) - Official Strapi documentation.
-- [Strapi tutorials](https://strapi.io/tutorials) - List of tutorials made by the core team and the community.
-- [Strapi blog](https://strapi.io/blog) - Official Strapi blog containing articles made by the Strapi team and the community.
-- [Changelog](https://strapi.io/changelog) - Find out about the Strapi product updates, new features and general improvements.
-
-Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/strapi). Your feedback and contributions are welcome!
-
-## ✨ Community
-
-- [Discord](https://discord.strapi.io) - Come chat with the Strapi community including the core team.
-- [Forum](https://forum.strapi.io/) - Place to discuss, ask questions and find answers, show your Strapi project and get feedback or just talk with other Community members.
-- [Awesome Strapi](https://github.com/strapi/awesome-strapi) - A curated list of awesome things related to Strapi.
-
----
-
-<sub>🤫 Psst! [Strapi is hiring](https://strapi.io/careers).</sub>
+✨

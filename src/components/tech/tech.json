@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_tech_teches",
+  "info": {
+    "displayName": "Tech",
+    "icon": "archive"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
